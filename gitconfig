@@ -2,7 +2,7 @@
   name = Thilo Rusche
   email = thilorusche@gmail.com
 [core]
-  editor = vim
+	editor = vim
   excludesfile = /home/trusche/.gitignore
 [color]
   ui = true
@@ -30,3 +30,5 @@
   helper = osxkeychain
 [init]
 	defaultBranch = main
+[fetch]
+	prune = true

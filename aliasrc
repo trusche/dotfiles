@@ -4,8 +4,8 @@ alias fs='foreman start'
 alias brewall='brew update && brew cleanup; brew doctor'
 alias killchrome='killall "Google Chrome"'
 
-alias dc=docker-compose
-alias dce='docker-compose exec'
+alias dc=docker compose
+alias dce='docker compose exec'
 
 alias hr='heroku run'
 alias rba='bundle exec rubocop --parallel -a'

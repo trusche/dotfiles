@@ -1,6 +1,6 @@
 # If you come from bash you might have to change your $PATH.
 # export PATH=$HOME/bin:/usr/local/bin:$PATH
-export PATH="/usr/local/opt/libpq/bin:$PATH:./bin"
+export PATH="/usr/local/opt/libpq/bin:/usr/local/sbin:$PATH:./bin"
 
 # Path to your oh-my-zsh installation.
 export ZSH="/Users/trusche/.oh-my-zsh"
@@ -104,3 +104,4 @@ export BUNDLER_EDITOR=code
 export EDITOR=vim
 
 export PATH="$HOME/.yarn/bin:$HOME/.config/yarn/global/node_modules/.bin:$PATH"
+export PATH="/usr/local/opt/postgresql@16/bin:$PATH"
