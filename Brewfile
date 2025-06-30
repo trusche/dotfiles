@@ -9,6 +9,7 @@ brew "bash-git-prompt"
 brew "heroku"
 brew "libpq"
 brew "rbenv"
+brew "1password-cli"
 
 cask "chromedriver"
 cask "rectangle" # window manager https://github.com/rxhanson/Rectangle
