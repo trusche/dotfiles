@@ -105,3 +105,6 @@ export EDITOR=vim
 
 export PATH="$HOME/.yarn/bin:$HOME/.config/yarn/global/node_modules/.bin:$PATH"
 export PATH="/usr/local/opt/postgresql@16/bin:$PATH"
+
+# Added by `rbenv init` on Sun 31 Aug 2025 14:21:53 IST
+eval "$(rbenv init - --no-rehash zsh)"
