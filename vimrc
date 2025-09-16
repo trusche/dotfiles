@@ -20,7 +20,6 @@ call plug#begin('~/.vim/plugged')
 Plug 'junegunn/fzf', { 'do': { -> fzf#install() } }
 Plug 'junegunn/fzf.vim'
 Plug 'itchyny/lightline.vim'
-Plug 'joshdick/onedark.vim'
 Plug 'tpope/vim-eunuch' " move and rename files in buffer
 Plug 'scrooloose/nerdtree'
 Plug 'vim-ruby/vim-ruby'
@@ -69,7 +68,6 @@ let g:netrw_winsize = 25
 
 set termguicolors
 set guifont=Fira\ Code:h13
-colorscheme onedark
 " set lighline theme inside lightline config
 let g:lightline = { 'colorscheme': 'onedark' }
 

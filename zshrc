@@ -69,7 +69,7 @@ ZSH_THEME="robbyrussell"
 # Custom plugins may be added to ~/.oh-my-zsh/custom/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
-plugins=(git rbenv ruby bundler osx dotenv rake nvm npm)
+plugins=(git rbenv ruby bundler macos 1password dotenv rake nvm npm)
 
 source $ZSH/oh-my-zsh.sh
 
@@ -108,3 +108,10 @@ export PATH="/usr/local/opt/postgresql@16/bin:$PATH"
 
 # Added by `rbenv init` on Sun 31 Aug 2025 14:21:53 IST
 eval "$(rbenv init - --no-rehash zsh)"
+
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+
+# Added by SerpApi configure-environment script on 2025-09-01 10:37:45 +0100
+export OBJC_DISABLE_INITIALIZE_FORK_SAFETY=YES

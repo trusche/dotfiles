@@ -12,6 +12,7 @@ brew "rbenv"
 
 cask "1password-cli"
 cask "chromedriver"
+cask "ngrok"
 # cask "rectangle" # window manager https://github.com/rxhanson/Rectangle
 
 
