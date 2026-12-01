@@ -20,6 +20,7 @@ call plug#begin('~/.vim/plugged')
 Plug 'junegunn/fzf', { 'do': { -> fzf#install() } }
 Plug 'junegunn/fzf.vim'
 Plug 'itchyny/lightline.vim'
+Plug 'joshdick/onedark.vim' " colorscheme + matching lightline theme
 Plug 'tpope/vim-eunuch' " move and rename files in buffer
 Plug 'scrooloose/nerdtree'
 Plug 'vim-ruby/vim-ruby'
@@ -31,6 +32,8 @@ Plug 'pangloss/vim-javascript'
 Plug 'mileszs/ack.vim'
 
 call plug#end()
+
+colorscheme onedark
 
 let g:ale_fixers = {
   \   'javascript': ['prettier'],

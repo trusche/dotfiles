@@ -3,7 +3,7 @@
   email = thilorusche@gmail.com
 [core]
 	editor = vim
-  excludesfile = /home/trusche/.gitignore
+	excludesfile = /Users/trusche/.gitignore
 [color]
   ui = true
 [push]

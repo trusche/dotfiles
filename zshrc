@@ -115,3 +115,13 @@ export NVM_DIR="$HOME/.nvm"
 
 # Added by SerpApi configure-environment script on 2025-09-01 10:37:45 +0100
 export OBJC_DISABLE_INITIALIZE_FORK_SAFETY=YES
+
+export TAILSCALE_BE_CLI=1
+alias tailscale="/Applications/Tailscale.app/Contents/MacOS/Tailscale"
+
+# iTerm sometimes starts without SSH_AUTH_SOCK; fall back to the macOS launchd agent
+if [[ -z "$SSH_AUTH_SOCK" ]]; then
+  sockets=(/var/run/com.apple.launchd.*/Listeners(N) /private/tmp/com.apple.launchd.*/Listeners(N))
+  export SSH_AUTH_SOCK=$sockets[1]
+  unset sockets
+fi
